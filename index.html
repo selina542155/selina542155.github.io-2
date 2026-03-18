@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>Selina Portfolio</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f4f4f4;
+}
+
+/* header */
+
+header{
+background:white;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #ddd;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+margin:0;
+padding:0;
+}
+
+nav a{
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+
+/* hero */
+
+.hero{
+height:320px;
+background:url("images/dog_hero.jpg") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:38px;
+font-weight:bold;
+}
+
+/* container */
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:40px 20px;
+}
+
+/* about */
+
+.about{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+margin-bottom:40px;
+}
+
+.about img{
+width:200px;
+border-radius:10px;
+display:block;
+margin-bottom:15px;
+}
+
+/* cards */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:25px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+margin-top:0;
+}
+
+.btn{
+margin-top:10px;
+display:inline-block;
+padding:8px 15px;
+background:black;
+color:white;
+border-radius:5px;
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Selina</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="detail_youngmind.html" target="_blank">Youngmind</a></li>
+<li><a href="detail_esg.html" target="_blank">ESG</a></li>
+<li><a href="detail_tutoring.html" target="_blank">Tutoring</a></li>
+<li><a href="detail_overseas.html" target="_blank">Overseas</a></li>
+</ul>
+</nav>
+
+</header>
+
+<div class="hero">
+Selina Portfolio
+</div>
+
+<div class="container">
+
+<div class="about">
+
+<img src="images/profilejpg.jpg">
+
+<h2>About Me</h2>
+
+<p>
+콘텐츠 제작과 디지털 마케팅에 관심이 있으며 다양한 프로젝트를 통해
+콘텐츠 기획과 제작 경험을 쌓아가고 있습니다.
+</p>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Youngmind 서포터즈</h3>
+
+<p>정신건강 바로알기 캠페인 콘텐츠 제작 활동</p>
+
+<a href="detail_youngmind.html" target="_blank" class="btn">
+자세히 보기
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>국립공원 ESG 서포터즈</h3>
+
+<p>환경 캠페인 콘텐츠 제작 및 협업 프로젝트</p>
+
+<a href="detail_esg.html" target="_blank" class="btn">
+자세히 보기
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>백양 튜터링</h3>
+
+<p>해부생리학 학습 프로그램 운영</p>
+
+<a href="detail_tutoring.html" target="_blank" class="btn">
+자세히 보기
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>재외동포 모국연수 홍보 서포터즈</h3>
+
+<p>온라인 강의 및 홍보 콘텐츠 제작 활동</p>
+
+<a href="detail_overseas.html" target="_blank" class="btn">
+자세히 보기
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
